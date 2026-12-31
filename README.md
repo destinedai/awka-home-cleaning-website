@@ -23,23 +23,22 @@
 > (owner price list for those two is still to be supplied — no prices are
 > invented on the site).
 
-## Design — new generation
+## Design — page by page, new generation
 
-A **new-generation** layout benchmarked against established Nigerian cleaning
-websites (instant booking, priced services, plans, trust and coverage
-sections) and rebuilt with current design patterns: **white with deep teal**
-bento layout, sticky header and sticky mobile booking bar, and a hero that
-pairs **real human cleaning video** with an **instant price widget** (service,
-bedrooms and state → live price → book). Priced service cards, frequency /
-subscription plans, a three-step how-it-works, trust and nationwide coverage
-sections, FAQ and a full footer complete the page. Four more real duty clips —
-vacuuming, window-wiping, spray-and-shine and bathroom scrubbing — play live
-with poster fallbacks. No cartoons, no AI-looking people: real customers
-patronise this business, so real human beings clean on the site. Warm human
-copy and prominent WhatsApp contact for talking to a real person. Scroll
-reveals, parallax, spring micro-interactions, animated price transitions and
-view transitions between booking → payment → receipt; respects
-`prefers-reduced-motion` and stays smooth on phones.
+The site now loads **page by page** instead of packing everything into one
+long scroll: **Home, House Cleaning, Laundry, Event Planning, Prices,
+Book, About, FAQ/Support, Contact and Policies** are separate pages with
+smooth transitions. A **hamburger menu (three horizontal lines)** opens an
+elegant drawer listing every service and page. **Live bubbles float gently
+across the whole site**, and **every page has its own live animated
+banner** representing it — real human cleaning, laundry and event footage
+with poster fallbacks, animated headlines and bubbles. The design is
+**proper white background with fresh deep-teal accents**, dark readable
+text, soft shadows and superior spacing — simple, clean and classy, no
+cartoons and no AI-looking people. Sticky header, sticky mobile booking
+bar, instant price widget, priced service cards, frequency plans,
+how-it-works, trust and nationwide coverage, FAQ, chat and a full footer
+complete the experience; `prefers-reduced-motion` is respected.
 
 ## Live price database
 
