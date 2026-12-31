@@ -19,19 +19,23 @@
 > **Status:** Live. Business name is still a placeholder ("Home Cleaning
 > Services") and a custom domain will be added later.
 
-## Design
+## Design — new generation
 
-A simple, clean **white with deep teal** identity — fresh and easy on the
-eye, not over-sophisticated. Real customers patronise this business, so the
-site shows **real human beings cleaning**: a real-human hero video (cleaners
-vacuuming and mopping a living room) plus four real duty clips — vacuuming,
-window-wiping, spray-and-shine and bathroom scrubbing — embedded in the page
-so they play live with poster fallbacks. No cartoons, no AI-looking people.
-Warm human copy and prominent WhatsApp contact for talking to a real person.
-Modern techniques throughout: scroll-triggered reveals, parallax, spring
-micro-interactions, animated price transitions, and view transitions between
-booking → payment → receipt. Respects `prefers-reduced-motion` and stays
-smooth on phones.
+A **new-generation** layout benchmarked against established Nigerian cleaning
+websites (instant booking, priced services, plans, trust and coverage
+sections) and rebuilt with current design patterns: **white with deep teal**
+bento layout, sticky header and sticky mobile booking bar, and a hero that
+pairs **real human cleaning video** with an **instant price widget** (service,
+bedrooms and state → live price → book). Priced service cards, frequency /
+subscription plans, a three-step how-it-works, trust and nationwide coverage
+sections, FAQ and a full footer complete the page. Four more real duty clips —
+vacuuming, window-wiping, spray-and-shine and bathroom scrubbing — play live
+with poster fallbacks. No cartoons, no AI-looking people: real customers
+patronise this business, so real human beings clean on the site. Warm human
+copy and prominent WhatsApp contact for talking to a real person. Scroll
+reveals, parallax, spring micro-interactions, animated price transitions and
+view transitions between booking → payment → receipt; respects
+`prefers-reduced-motion` and stays smooth on phones.
 
 ## Live price database
 
