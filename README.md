@@ -1,8 +1,8 @@
 <div align="center">
 
-# Home Cleaning Services · Nationwide Nigeria
+# Laundry · House Cleaning · Event Planning — Nationwide Nigeria
 
-### A clean home, without the stress — anywhere in Nigeria.
+### Laundry, a clean home, and events handled — without the stress, anywhere in Nigeria.
 
 **Book online in minutes, see your price calculated live, confirm on WhatsApp.**
 
@@ -16,8 +16,12 @@
 
 ---
 
-> **Status:** Live. Business name is still a placeholder ("Home Cleaning
-> Services") and a custom domain will be added later.
+> **Status:** Live. Business name is still a placeholder and a custom domain
+> will be added later. The business specialises in **Laundry, House Cleaning
+> and Event Planning**. House-cleaning prices are calculated live on the site;
+> laundry and event-planning prices are confirmed by quote on WhatsApp
+> (owner price list for those two is still to be supplied — no prices are
+> invented on the site).
 
 ## Design — new generation
 
@@ -53,10 +57,16 @@ editable place) that calculates the total **before** payment:
 Rates are a starting price list — adjust them in `PRICE_DB` and merge to
 `main` to update the live site.
 
-## Services
+## Services — three specialities
 
-Regular home cleaning · Deep cleaning · Move-in / move-out · Kitchen ·
-Bathroom · Office & shop cleaning.
+1. **Laundry** — wash, iron and fold with pickup & delivery. Book a pickup
+   on the site; price confirmed by quote on WhatsApp.
+2. **House Cleaning** — regular home cleaning · deep cleaning · move-in /
+   move-out · kitchen · bathroom · office & shop cleaning, with live
+   calculated prices (see price database below).
+3. **Event Planning** — birthdays, weddings and corporate events:
+   decoration and coordination. Tell us about your event on the site; price
+   confirmed by quote on WhatsApp.
 
 ## How booking works — nationwide
 
@@ -152,6 +162,6 @@ GitHub shows at the registrar, then tick **Enforce HTTPS**.
 
 <div align="center">
 
-**Home Cleaning Services — a clean home, without the stress.**
+**Laundry · House Cleaning · Event Planning — without the stress.**
 
 </div>
