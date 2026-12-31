@@ -21,15 +21,17 @@
 
 ## Design
 
-A shorter, simpler, eye-catching **royal indigo/violet with peach and amber**
-identity on cream — classy, not a colour riot. The header stars a **CSS/SVG
-animated lady cleaner mopping live** — arms and mop swaying, bucket beside her,
-bubbles floating to and fro, and a shine trail spreading across the floor —
-plus four more animated duty scenes (wiping, vacuuming, spraying, scrubbing)
-built with CSS keyframes, not static photos sliding around. Modern techniques
-throughout: scroll-triggered reveals, parallax, spring micro-interactions,
-animated price transitions, and view transitions between booking → payment →
-receipt. Respects `prefers-reduced-motion` and stays smooth on phones.
+A simple, clean **white with deep teal** identity — fresh and easy on the
+eye, not over-sophisticated. Real customers patronise this business, so the
+site shows **real human beings cleaning**: a real-human hero video (cleaners
+vacuuming and mopping a living room) plus four real duty clips — vacuuming,
+window-wiping, spray-and-shine and bathroom scrubbing — embedded in the page
+so they play live with poster fallbacks. No cartoons, no AI-looking people.
+Warm human copy and prominent WhatsApp contact for talking to a real person.
+Modern techniques throughout: scroll-triggered reveals, parallax, spring
+micro-interactions, animated price transitions, and view transitions between
+booking → payment → receipt. Respects `prefers-reduced-motion` and stays
+smooth on phones.
 
 ## Live price database
 
