@@ -21,13 +21,15 @@
 
 ## Design
 
-A shorter, simpler, classy **emerald and brass** identity that speaks for the
-brand — no colour riot. Modern animated-website techniques: smooth
-scroll-triggered reveals, parallax, spring-like micro-interactions, animated
-price transitions, view transitions between booking → payment → receipt,
-moving cleaning imagery (pan/zoom motion, not static slides), and bubbles
-kept to one hero corner. Respects `prefers-reduced-motion` and stays smooth
-on phones.
+A shorter, simpler, eye-catching **royal indigo/violet with peach and amber**
+identity on cream — classy, not a colour riot. The header stars a **CSS/SVG
+animated lady cleaner mopping live** — arms and mop swaying, bucket beside her,
+bubbles floating to and fro, and a shine trail spreading across the floor —
+plus four more animated duty scenes (wiping, vacuuming, spraying, scrubbing)
+built with CSS keyframes, not static photos sliding around. Modern techniques
+throughout: scroll-triggered reveals, parallax, spring micro-interactions,
+animated price transitions, and view transitions between booking → payment →
+receipt. Respects `prefers-reduced-motion` and stays smooth on phones.
 
 ## Live price database
 
@@ -71,7 +73,7 @@ Anyone in **any part of Nigeria** can order:
 ## Customer support & smart chat
 
 - **Customer support section** with WhatsApp/call contact and help topics.
-- **Live chat assistant** on the site answers questions about services,
+- **Unmissable "Chat with us" button** (pulsing, bottom-right, with a greeting bubble) opens the live chat assistant, which answers questions about services,
   prices, coverage, booking, payment and rescheduling, with quick-reply
   chips — and hands over to a human on WhatsApp whenever it is unsure.
   It is a built-in smart assistant (no external AI API key on a static
